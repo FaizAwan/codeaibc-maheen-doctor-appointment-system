@@ -1,2 +1,5 @@
-# codeaibc-maheen-doctor-appointment-system
-Doctor appointment system by Maheenaibc
+# Doctor appointment system
+
+Built by **Maheenaibc** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/maheen/doctor-appointment-system/

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — SehatDesk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <nav class="site-nav container" aria-label="Main">
+    <a class="brand" href="index.html">Sehat<span>Desk</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="features.html">Features</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a class="btn btn-primary" href="login.html">Log in</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="main" class="container page">
+  <h1>Contact us</h1>
+  <p>This demo form saves your message into the Contact messages module in the app, in this browser only.</p>
+  <form id="contactForm" class="form card" novalidate>
+    <div class="field">
+      <label for="cName">Your name</label>
+      <input id="cName" name="name" type="text" required autocomplete="name">
+      <span class="err" data-err="name"></span>
+    </div>
+    <div class="field">
+      <label for="cEmail">Email</label>
+      <input id="cEmail" name="email" type="email" required autocomplete="email">
+      <span class="err" data-err="email"></span>
+    </div>
+    <div class="field">
+      <label for="cSubject">Subject</label>
+      <input id="cSubject" name="subject" type="text" required>
+      <span class="err" data-err="subject"></span>
+    </div>
+    <div class="field">
+      <label for="cMsg">Message</label>
+      <textarea id="cMsg" name="message" rows="5" required></textarea>
+      <span class="err" data-err="message"></span>
+    </div>
+    <button class="btn btn-primary" type="submit">Send message</button>
+    <p class="form-note" id="contactStatus" role="status"></p>
+  </form>
+</main>
+<footer class="site-foot">
+  <div class="container">
+    <p>SehatDesk demo. Data lives only in this browser.</p>
+    <nav aria-label="Footer"><a href="index.html">Home</a> <a href="about.html">About</a> <a href="pricing.html">Pricing</a></nav>
+  </div>
+</footer>
+<script src="js/data.js"></script>
+<script src="js/seed.js"></script>
+<script src="js/modules.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/public.js"></script>
+</body>
+</html>

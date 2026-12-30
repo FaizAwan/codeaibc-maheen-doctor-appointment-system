@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Log in — SehatDesk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <nav class="site-nav container" aria-label="Main">
+    <a class="brand" href="index.html">Sehat<span>Desk</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a class="btn btn-primary" href="signup.html">Sign up</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="main" class="container page">
+  <h1>Log in</h1>
+  <p class="form-note">Demo only: this demo never collects real passwords. Any email and any password will open the app. Pick a role to switch the demo view.</p>
+  <form id="loginForm" class="form card" novalidate>
+    <div class="field">
+      <label for="lRole">Role switcher</label>
+      <select id="lRole" name="role">
+        <option value="patient">Patient</option>
+        <option value="receptionist">Receptionist</option>
+        <option value="doctor">Doctor</option>
+        <option value="superadmin">Super admin</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="lEmail">Email</label>
+      <input id="lEmail" name="email" type="email" required autocomplete="email">
+      <span class="err" data-err="email"></span>
+    </div>
+    <div class="field">
+      <label for="lPass">Password (demo)</label>
+      <input id="lPass" name="password" type="password" required autocomplete="current-password">
+      <span class="err" data-err="password"></span>
+    </div>
+    <button class="btn btn-primary" type="submit">Log in</button>
+    <p class="form-note" id="loginStatus" role="status"></p>
+    <p class="form-note">New here? <a href="signup.html">Sign up</a></p>
+  </form>
+</main>
+<footer class="site-foot">
+  <div class="container"><p>SehatDesk demo. Data lives only in this browser.</p></div>
+</footer>
+<script src="js/auth.js"></script>
+</body>
+</html>
